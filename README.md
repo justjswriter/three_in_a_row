@@ -1,5 +1,5 @@
 # three_in_a_row
-# 🎮 Three in a Row — Prototype (OpenGL / C++)
+# Three in a Row — Prototype (OpenGL / C++)
 
 A simple prototype of a **match-3 puzzle game** (similar to *Bejeweled* or *Candy Crush*) built with **C++ and OpenGL** using **GLFW** for window management.
 
@@ -7,7 +7,7 @@ This version focuses on **core gameplay logic**, **basic rendering**, and one **
 
 ---
 
-## 🧩 Overview
+## Overview
 
 The game displays a **7×7 board** of colored shapes.  
 Players can click and swap adjacent cells to make lines of three or more matching shapes.  
@@ -20,19 +20,19 @@ This prototype was created as part of a team project to implement:
 
 ---
 
-## ✨ Features
+## Features
 
-- 🎨 **Five shape types:** Circle, Square, Triangle, Star, Hexagon  
-- 💡 **Soft shadow effect** under each shape (feature implementation)
-- 🖱️ **Mouse interaction:** click, select, swap, hover highlight  
-- 🧠 **Match detection:** finds and removes horizontal/vertical lines of 3+  
-- 🔄 **Gravity & refill:** empty cells refill automatically  
-- 🔁 **Smooth hover animation** and subtle specular highlights  
-- 🪶 **Minimal OpenGL-based rendering**, no external game engine used
+ **Five shape types:** Circle, Square, Triangle, Star, Hexagon  
+ **Soft shadow effect** under each shape (feature implementation)
+ **Mouse interaction:** click, select, swap, hover highlight  
+ **Match detection:** finds and removes horizontal/vertical lines of 3+  
+ **Gravity & refill:** empty cells refill automatically  
+ **Smooth hover animation** and subtle specular highlights  
+ **Minimal OpenGL-based rendering**, no external game engine used
 
 ---
 
-## 🧱 Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |------------|-------------|
@@ -44,7 +44,7 @@ This prototype was created as part of a team project to implement:
 
 ---
 
-## 🚀 How to Build & Run
+##  How to Build & Run
 
 ### 1. Prerequisites
 Make sure you have:
