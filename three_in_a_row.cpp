@@ -61,7 +61,7 @@ const Col COLOR_SQUARE = { 1.00f, 0.29f, 0.29f };
 const Col COLOR_TRIANGLE = { 1.00f, 0.83f, 0.31f };
 const Col COLOR_STAR = { 0.67f, 0.38f, 1.00f };
 const Col COLOR_HEXAGON = { 0.25f, 0.78f, 0.35f };
-const Col COLOR_BACKGROUND_PANEL = { 0.1f, 0.12f, 0.14f };
+const Col COLOR_BACKGROUND_PANEL = { 0.4f, 0.4f, 0.4f };
 
 int bombsLeft = 10;
 int hammersLeft = 10;
@@ -452,15 +452,7 @@ void finalizeSwap(int x1, int y1, int x2, int y2) {
     board[x1][y1].dying = board[x2][y2].dying = false;
     board[x1][y1].scale = board[x2][y2].scale = 1.0f;
 }
-void drawFilledCircle(float cx, float cy, float radius, int segments = 48) {
-    glBegin(GL_TRIANGLE_FAN);
-    glVertex2f(cx, cy);
-    for (int i = 0; i <= segments; ++i) {
-        float a = i * 2.0f * M_PI / segments;
-        glVertex2f(cx + cosf(a) * radius, cy + sinf(a) * radius);
-    }
-    glEnd();
-}
+
 void drawCellVisual(const Cell& c, float cx, float cy, float cellSize) {
     if (c.shape == NONE && !c.dying) return;
     float sscale = c.scale;
@@ -605,7 +597,7 @@ void applyHammerAt(int cx, int cy) {
 int main() {
     srand((unsigned int)time(nullptr));
     if (!glfwInit()) { std::cerr << "GLFW init failed\n"; return -1; }
-    GLFWwindow* win = glfwCreateWindow(WINDOW_SIZE, WINDOW_SIZE, "Three in a Row - Fixed", NULL, NULL);
+    GLFWwindow* win = glfwCreateWindow(WINDOW_SIZE, WINDOW_SIZE, "Three in a Row - GAME", NULL, NULL);
     if (!win) { glfwTerminate(); return 0; }
     glfwMakeContextCurrent(win);
     glEnable(GL_BLEND);
