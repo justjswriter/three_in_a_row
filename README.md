@@ -5,6 +5,10 @@ A simple prototype of a **match-3 puzzle game** (similar to *Bejeweled* or *Cand
 
 This version focuses on **core gameplay logic**, **basic rendering**, and one **visual enhancement feature** — *Screen Space Ambient Occlusion (SSAO)-inspired soft shadows*.
 
+
+https://github.com/user-attachments/assets/26a9d86d-fcbb-48c7-a4da-039cf391e173
+
+
 ---
 
 ## Overview
